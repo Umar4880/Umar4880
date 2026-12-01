@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 374" width="880" height="374" role="img" aria-label="Applied AI Technical System Schematic">
+  <defs>
+    
+    <pattern id="sgrid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E7E2D6" stroke-width="0.7" />
+    </pattern>
+    <marker id="arr-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C84B24" />
+    </marker>
+    <marker id="arr-s-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2D6A4F" />
+    </marker>
+  </defs>
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+    @keyframes wave1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+    @keyframes wave2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 5 15; animation: flow 1.8s linear infinite; }
+    .w1 { transform-box: fill-box; transform-origin: center; animation: wave1 1.3s ease-in-out infinite; }
+    .w2 { transform-box: fill-box; transform-origin: center; animation: wave2 1.6s ease-in-out infinite; }
+  </style>
+
+
+  <!-- Outer Blueprint Plate -->
+  <rect x="2" y="2" width="876" height="370" rx="14" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1.5" />
+  <rect x="2" y="2" width="876" height="370" rx="14" fill="url(#sgrid-light)" opacity="0.45" />
+  <g stroke="#7B808C" stroke-width="1"><line x1="15" y1="20" x2="25" y2="20"/><line x1="20" y1="15" x2="20" y2="25"/></g>
+  <g stroke="#7B808C" stroke-width="1"><line x1="855" y1="20" x2="865" y2="20"/><line x1="860" y1="15" x2="860" y2="25"/></g>
+  <g stroke="#7B808C" stroke-width="1"><line x1="15" y1="354" x2="25" y2="354"/><line x1="20" y1="349" x2="20" y2="359"/></g>
+  <g stroke="#7B808C" stroke-width="1"><line x1="855" y1="354" x2="865" y2="354"/><line x1="860" y1="349" x2="860" y2="359"/></g>
+
+  <!-- Plate Header -->
+  <text x="36" y="36" fill="#18191C" font-size="11.5" font-weight="700" letter-spacing="1.1" class="mono">APPLIED AI ARCHITECTURE SCHEMATIC</text>
+  <text x="844" y="36" text-anchor="end" fill="#575B66" font-size="10.5" class="mono">SIGNAL FLOW: INGESTION → ORCHESTRATION → EVALUATION</text>
+  <line x1="36" y1="48" x2="844" y2="48" stroke="#D6CFC2" stroke-width="1" />
+
+  <!-- Orthogonal Bus Traces (drawn under nodes) -->
+  <!-- A (Ingestion) -> C (Knowledge) -->
+  <path d="M 204 126 L 248 126" fill="none" stroke="#BFB7A8" stroke-width="1.6" />
+  <path d="M 204 126 L 248 126" fill="none" stroke="#2D6A4F" stroke-width="1.8" class="flow" marker-end="url(#arr-s-light)" />
+
+  <!-- B (Channels) -> D (Orchestration) -->
+  <path d="M 204 256 L 248 256" fill="none" stroke="#BFB7A8" stroke-width="1.6" />
+  <path d="M 204 256 L 248 256" fill="none" stroke="#C84B24" stroke-width="1.8" class="flow" marker-end="url(#arr-light)" />
+
+  <!-- C (Knowledge) <-> D (Orchestration) -->
+  <path d="M 346 184 L 346 202" fill="none" stroke="#BFB7A8" stroke-width="1.6" />
+  <path d="M 346 184 L 346 202" fill="none" stroke="#2D6A4F" stroke-width="1.8" class="flow" />
+
+  <!-- D (Orchestration) -> E (Backend & Data) -->
+  <path d="M 444 256 L 488 256" fill="none" stroke="#BFB7A8" stroke-width="1.6" />
+  <path d="M 444 256 L 488 256" fill="none" stroke="#C84B24" stroke-width="1.8" class="flow" marker-end="url(#arr-light)" />
+
+  <!-- C (Knowledge) -> E (Backend Storage) -->
+  <path d="M 444 126 L 488 126" fill="none" stroke="#BFB7A8" stroke-width="1.6" />
+  <path d="M 444 126 L 488 126" fill="none" stroke="#2D6A4F" stroke-width="1.8" class="flow" />
+
+  <!-- E -> F (Outcomes) -->
+  <path d="M 674 188 L 718 188" fill="none" stroke="#BFB7A8" stroke-width="1.6" />
+  <path d="M 674 188 L 718 188" fill="none" stroke="#C84B24" stroke-width="1.8" class="flow" marker-end="url(#arr-light)" />
+
+  <!-- Feedback Loop Bus (Bottom) -->
+  <path d="M 786 308 L 786 336 L 346 336 L 346 308" fill="none" stroke="#D6CFC2" stroke-width="1.4" stroke-dasharray="4 4" />
+  <circle cx="346" cy="336" r="3" fill="#C84B24" />
+  <circle cx="786" cy="336" r="3" fill="#2D6A4F" />
+
+  <!-- BLOCK A: Ingestion & Parsing -->
+  <rect x="36" y="68" width="168" height="116" rx="9" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1.2" />
+  <line x1="36" y1="92" x2="204" y2="92" stroke="#D6CFC2" stroke-width="1" />
+  <text x="48" y="84" fill="#2D6A4F" font-size="9.5" font-weight="700" class="mono">01 · INGESTION</text>
+  <text x="48" y="112" fill="#18191C" font-size="12" font-weight="700" class="sans">Docling &amp; PyMuPDF</text>
+  <text x="48" y="131" fill="#575B66" font-size="10.5" class="sans">PDF · DOCX · JSON · Web</text>
+  <text x="48" y="149" fill="#575B66" font-size="10.5" class="sans">Parsing &amp; chunking</text>
+  <text x="48" y="167" fill="#7B808C" font-size="9.5" class="mono">Metadata extraction</text>
+
+  <!-- BLOCK B: Channels & Voice -->
+  <rect x="36" y="202" width="168" height="106" rx="9" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1.2" />
+  <line x1="36" y1="226" x2="204" y2="226" stroke="#D6CFC2" stroke-width="1" />
+  <text x="48" y="218" fill="#C84B24" font-size="9.5" font-weight="700" class="mono">02 · CHANNELS</text>
+  <text x="48" y="245" fill="#18191C" font-size="12" font-weight="700" class="sans">FastAPI &amp; LiveKit</text>
+  <text x="48" y="264" fill="#575B66" font-size="10.5" class="sans">REST API endpoints</text>
+  <text x="48" y="282" fill="#575B66" font-size="10.5" class="sans">WebRTC realtime voice</text>
+  <text x="48" y="298" fill="#7B808C" font-size="9.5" class="mono">Conversational state</text>
+
+  <!-- BLOCK C: Knowledge & RAG -->
+  <rect x="248" y="68" width="196" height="116" rx="9" fill="#EDE8DD" stroke="#2D6A4F" stroke-width="1.2" />
+  <line x1="248" y1="92" x2="444" y2="92" stroke="#D6CFC2" stroke-width="1" />
+  <text x="260" y="84" fill="#2D6A4F" font-size="9.5" font-weight="700" class="mono">03 · KNOWLEDGE &amp; RAG</text>
+  <text x="260" y="112" fill="#18191C" font-size="12" font-weight="700" class="sans">Qdrant · FAISS · Chroma</text>
+  <text x="260" y="131" fill="#575B66" font-size="10.5" class="sans">Embeddings &amp; semantic search</text>
+  <text x="260" y="149" fill="#575B66" font-size="10.5" class="sans">Tenant-aware boundaries</text>
+  <text x="260" y="167" fill="#7B808C" font-size="9.5" class="mono">Query routing &amp; context prep</text>
+
+  <!-- BLOCK D: Stateful Orchestration -->
+  <rect x="248" y="202" width="196" height="106" rx="9" fill="#EDE8DD" stroke="#C84B24" stroke-width="1.2" />
+  <line x1="248" y1="226" x2="444" y2="226" stroke="#D6CFC2" stroke-width="1" />
+  <text x="260" y="218" fill="#C84B24" font-size="9.5" font-weight="700" class="mono">04 · ORCHESTRATION</text>
+  <text x="260" y="245" fill="#18191C" font-size="12" font-weight="700" class="sans">LangGraph &amp; LangChain</text>
+  <text x="260" y="264" fill="#575B66" font-size="10.5" class="sans">Supervisor &amp; specialist roles</text>
+  <text x="260" y="282" fill="#575B66" font-size="10.5" class="sans">Tool calling &amp; checkpoints</text>
+  <text x="260" y="298" fill="#7B808C" font-size="9.5" class="mono">Human-in-the-loop review</text>
+
+  <!-- BLOCK E: Backend & Data Layer -->
+  <rect x="488" y="68" width="186" height="240" rx="9" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1.2" />
+  <line x1="488" y1="92" x2="674" y2="92" stroke="#D6CFC2" stroke-width="1" />
+  <text x="500" y="84" fill="#18191C" font-size="9.5" font-weight="700" class="mono">05 · BACKEND &amp; DATA</text>
+
+  <rect x="500" y="104" width="162" height="40" rx="6" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="510" y="121" fill="#18191C" font-size="11" font-weight="600" class="sans">PostgreSQL + SQLAlchemy</text>
+  <text x="510" y="136" fill="#7B808C" font-size="9.5" class="mono">Relational app state</text>
+
+  <rect x="500" y="152" width="162" height="40" rx="6" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="510" y="169" fill="#18191C" font-size="11" font-weight="600" class="sans">Redis &amp; Celery</text>
+  <text x="510" y="184" fill="#7B808C" font-size="9.5" class="mono">Async background queues</text>
+
+  <rect x="500" y="200" width="162" height="40" rx="6" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="510" y="217" fill="#18191C" font-size="11" font-weight="600" class="sans">S3 &amp; MinIO Storage</text>
+  <text x="510" y="232" fill="#7B808C" font-size="9.5" class="mono">Object &amp; document assets</text>
+
+  <rect x="500" y="248" width="162" height="46" rx="6" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="510" y="266" fill="#18191C" font-size="11" font-weight="600" class="sans">Docker &amp; API Integrations</text>
+  <text x="510" y="282" fill="#7B808C" font-size="9.5" class="mono">LLM APIs · Scikit · XGBoost</text>
+
+  <!-- BLOCK F: Outcomes & Eval -->
+  <rect x="718" y="68" width="126" height="240" rx="9" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1.2" />
+  <line x1="718" y1="92" x2="844" y2="92" stroke="#D6CFC2" stroke-width="1" />
+  <text x="730" y="84" fill="#2D6A4F" font-size="9.5" font-weight="700" class="mono">06 · OUTCOMES</text>
+  <text x="730" y="114" fill="#18191C" font-size="11.5" font-weight="700" class="sans">Grounded</text>
+  <text x="730" y="130" fill="#18191C" font-size="11.5" font-weight="700" class="sans">Outputs</text>
+  <line x1="730" y1="146" x2="832" y2="146" stroke="#D6CFC2" stroke-width="1" />
+  <text x="730" y="166" fill="#575B66" font-size="10" class="sans">Structured synthesis</text>
+  <text x="730" y="186" fill="#575B66" font-size="10" class="sans">Retrieval quality</text>
+  <text x="730" y="206" fill="#575B66" font-size="10" class="sans">Latency control</text>
+  <text x="730" y="226" fill="#575B66" font-size="10" class="sans">Failure analysis</text>
+  <rect x="730" y="252" width="102" height="38" rx="6" fill="#F6F3EC" stroke="#2D6A4F" stroke-width="1" />
+  <text x="781" y="269" text-anchor="middle" fill="#2D6A4F" font-size="9.5" font-weight="700" class="mono">EVIDENCE</text>
+  <text x="781" y="282" text-anchor="middle" fill="#575B66" font-size="9" class="mono">LOOP BACK</text>
+
+  <!-- Feedback Label -->
+  <rect x="380" y="324" width="376" height="24" rx="12" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1" />
+  <text x="568" y="340" text-anchor="middle" fill="#575B66" font-size="9.5" font-weight="600" class="mono">EVALUATE ON REAL EXAMPLES → REFINE RETRIEVAL &amp; PROMPTS</text>
+</svg>

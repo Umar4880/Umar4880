@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="880" height="186" role="img" aria-label="Engineering Stance, Trajectory, and Core Focus">
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+    @keyframes wave1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+    @keyframes wave2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 5 15; animation: flow 1.8s linear infinite; }
+    .w1 { transform-box: fill-box; transform-origin: center; animation: wave1 1.3s ease-in-out infinite; }
+    .w2 { transform-box: fill-box; transform-origin: center; animation: wave2 1.6s ease-in-out infinite; }
+  </style>
+
+  <!-- Tile 1: Engineering Stance (x=2, w=322) -->
+  <rect x="2" y="2" width="322" height="182" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <text x="20" y="34" fill="#F3EFE6" font-size="16" font-weight="700" class="sans">Systems Over Demos</text>
+  <text x="20" y="56" fill="#9CA3AF" font-size="11.5" class="sans">Not isolated notebooks or toy chatboxes.</text>
+  <text x="20" y="73" fill="#9CA3AF" font-size="11.5" class="sans">Reliable software wired into real workflows.</text>
+
+  <!-- Mini Connected Node Diagram -->
+  <rect x="20" y="102" width="286" height="54" rx="8" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <rect x="30" y="116" width="52" height="26" rx="5" fill="#1F232B" stroke="#E86A42" stroke-width="1.2" />
+  <text x="56" y="133" text-anchor="middle" fill="#F3EFE6" font-size="10.5" font-weight="700" class="mono">LLM</text>
+  <line x1="82" y1="129" x2="106" y2="129" stroke="#3A414E" stroke-width="1.5" />
+  <line x1="82" y1="129" x2="106" y2="129" stroke="#E86A42" stroke-width="1.5" class="flow" />
+  <rect x="108" y="116" width="44" height="26" rx="5" fill="#111317" stroke="#2A2E37" stroke-width="1" />
+  <text x="130" y="133" text-anchor="middle" fill="#9CA3AF" font-size="9.5" class="mono">TOOLS</text>
+  <rect x="158" y="116" width="42" height="26" rx="5" fill="#111317" stroke="#2A2E37" stroke-width="1" />
+  <text x="179" y="133" text-anchor="middle" fill="#9CA3AF" font-size="9.5" class="mono">DOCS</text>
+  <rect x="206" y="116" width="38" height="26" rx="5" fill="#111317" stroke="#2A2E37" stroke-width="1" />
+  <text x="225" y="133" text-anchor="middle" fill="#9CA3AF" font-size="9.5" class="mono">DBs</text>
+  <rect x="250" y="116" width="46" height="26" rx="5" fill="#111317" stroke="#2A2E37" stroke-width="1" />
+  <text x="273" y="133" text-anchor="middle" fill="#52B788" font-size="9.5" font-weight="700" class="mono">USERS</text>
+
+  <!-- Tile 2: Trajectory (x=338, w=264) -->
+  <rect x="338" y="2" width="264" height="182" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <text x="356" y="34" fill="#F3EFE6" font-size="16" font-weight="700" class="sans">GulzarSoft</text>
+
+  <line x1="364" y1="48" x2="364" y2="128" stroke="#2A2E37" stroke-width="1.5" />
+  <circle cx="364" cy="60" r="4.5" fill="#52B788" class="pulse" />
+  <text x="378" y="63" fill="#F3EFE6" font-size="11.5" font-weight="600" class="sans">Junior AI Engineer</text>
+  <text x="378" y="78" fill="#9CA3AF" font-size="10" class="mono">FEB 2026 – Present</text>
+
+  <circle cx="364" cy="106" r="4" fill="#111317" stroke="#9CA3AF" stroke-width="1.5" />
+  <text x="378" y="109" fill="#F3EFE6" font-size="11.5" font-weight="500" class="sans">AI/ML Intern</text>
+  <text x="378" y="124" fill="#6B7280" font-size="10" class="mono">DEC 2025 – FEB 2026</text>
+
+  <text x="356" y="148" fill="#9CA3AF" font-size="10" class="mono">Growing toward production AI</text>
+
+  <!-- Tile 3: Core Domains (x=616, w=262) -->
+  <rect x="616" y="2" width="262" height="182" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <text x="634" y="34" fill="#F3EFE6" font-size="16" font-weight="700" class="sans">Core Capabilities</text>
+
+  <rect x="634" y="48" width="108" height="24" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <text x="688" y="64" text-anchor="middle" fill="#F3EFE6" font-size="10.5" font-weight="600" class="mono">Agentic AI</text>
+  <rect x="748" y="48" width="112" height="24" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <text x="804" y="64" text-anchor="middle" fill="#F3EFE6" font-size="10.5" font-weight="600" class="mono">Tenant RAG</text>
+
+  <rect x="634" y="78" width="108" height="24" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <text x="688" y="94" text-anchor="middle" fill="#F3EFE6" font-size="10.5" font-weight="600" class="mono">FastAPI</text>
+  <rect x="748" y="78" width="112" height="24" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <text x="804" y="94" text-anchor="middle" fill="#F3EFE6" font-size="10.5" font-weight="600" class="mono">XGBoost ML</text>
+
+  <!-- Realtime Voice Signal Strip -->
+  <rect x="634" y="122" width="226" height="34" rx="6" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <text x="646" y="143" fill="#9CA3AF" font-size="10" font-weight="600" class="mono">LIVEKIT · WEBRTC</text>
+  <g transform="translate(790, 141)">
+    <rect x="0" y="-7" width="3" height="14" rx="1.5" fill="#52B788" class="w1" />
+    <rect x="7" y="-7" width="3" height="18" rx="1.5" fill="#E86A42" class="w2" />
+    <rect x="14" y="-6" width="3" height="12" rx="1.5" fill="#52B788" class="w1" />
+    <rect x="21" y="-7" width="3" height="18" rx="1.5" fill="#E86A42" class="w2" />
+    <rect x="28" y="-5" width="3" height="10" rx="1.5" fill="#52B788" class="w1" />
+    <rect x="35" y="-8" width="3" height="16" rx="1.5" fill="#E86A42" class="w2" />
+    <rect x="42" y="-6" width="3" height="12" rx="1.5" fill="#52B788" class="w1" />
+  </g>
+</svg>

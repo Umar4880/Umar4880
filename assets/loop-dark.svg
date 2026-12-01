@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 174" width="880" height="174" role="img" aria-label="8-Step Applied AI Operating Loop">
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+    @keyframes wave1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+    @keyframes wave2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 5 15; animation: flow 1.8s linear infinite; }
+    .w1 { transform-box: fill-box; transform-origin: center; animation: wave1 1.3s ease-in-out infinite; }
+    .w2 { transform-box: fill-box; transform-origin: center; animation: wave2 1.6s ease-in-out infinite; }
+  </style>
+
+  <rect x="2" y="2" width="876" height="170" rx="14" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <text x="28" y="30" fill="#F3EFE6" font-size="10.5" font-weight="700" letter-spacing="1" class="mono">OPERATING LOOP</text>
+  <text x="852" y="30" text-anchor="end" fill="#9CA3AF" font-size="10" class="mono">SMALLEST USEFUL SYSTEM → MEASURED ITERATION</text>
+  <line x1="28" y1="42" x2="852" y2="42" stroke="#2A2E37" stroke-width="1" />
+
+  <!-- Continuous Process Rail -->
+  <line x1="58" y1="76" x2="821" y2="76" stroke="#3A414E" stroke-width="2" />
+  <line x1="58" y1="76" x2="821" y2="76" stroke="#E86A42" stroke-width="2" class="flow" />
+  <circle cx="58" cy="76" r="14" fill="#181B21" stroke="#E86A42" stroke-width="1.5" /><text x="58" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">01</text><text x="58" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Problem</text>
+  <circle cx="167" cy="76" r="14" fill="#181B21" stroke="#52B788" stroke-width="1.5" /><text x="167" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">02</text><text x="167" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Data</text>
+  <circle cx="276" cy="76" r="14" fill="#181B21" stroke="#52B788" stroke-width="1.5" /><text x="276" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">03</text><text x="276" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Minimal</text>
+  <circle cx="385" cy="76" r="14" fill="#181B21" stroke="#52B788" stroke-width="1.5" /><text x="385" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">04</text><text x="385" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Tools</text>
+  <circle cx="494" cy="76" r="14" fill="#181B21" stroke="#52B788" stroke-width="1.5" /><text x="494" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">05</text><text x="494" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Tests</text>
+  <circle cx="603" cy="76" r="14" fill="#181B21" stroke="#E86A42" stroke-width="1.5" /><text x="603" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">06</text><text x="603" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Measure</text>
+  <circle cx="712" cy="76" r="14" fill="#181B21" stroke="#52B788" stroke-width="1.5" /><text x="712" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">07</text><text x="712" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Evidence</text>
+  <circle cx="821" cy="76" r="14" fill="#181B21" stroke="#E86A42" stroke-width="1.5" /><text x="821" y="79.5" text-anchor="middle" fill="#F3EFE6" font-size="9.5" font-weight="700" class="mono">08</text><text x="821" y="106" text-anchor="middle" fill="#9CA3AF" font-size="10.5" font-weight="600" class="sans">Repeat</text>
+
+  <!-- Core Belief Footer -->
+  <rect x="24" y="124" width="832" height="32" rx="7" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <text x="440" y="144" text-anchor="middle" fill="#F3EFE6" font-size="11" font-style="italic" class="sans">“AI becomes valuable when integrated into reliable software, supported by good data, given appropriate tools, and evaluated on real outcomes.”</text>
+</svg>

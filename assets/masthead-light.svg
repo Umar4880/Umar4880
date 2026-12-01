@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 244" width="640" height="244" role="img" aria-label="Rana Muhammad Umar Javaid - Applied AI Engineer">
+  <defs>
+    
+    <pattern id="mgrid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E7E2D6" stroke-width="0.7" />
+    </pattern>
+    <clipPath id="type-c1-light">
+      <rect x="30" y="122" width="332" height="22" class="clip1" />
+    </clipPath>
+    <clipPath id="type-c2-light">
+      <rect x="30" y="142" width="280" height="22" class="clip2" />
+    </clipPath>
+  </defs>
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+    @keyframes wave1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+    @keyframes wave2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+    @keyframes reveal1 {
+      0% { transform: translateX(-332px); }
+      34% { transform: translateX(0px); }
+      94% { transform: translateX(0px); }
+      100% { transform: translateX(-332px); }
+    }
+    @keyframes moveCur1 {
+      0% { transform: translateX(0px); }
+      34% { transform: translateX(332px); }
+      100% { transform: translateX(332px); }
+    }
+    @keyframes opCur1 {
+      0% { opacity: 1; }
+      34% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    @keyframes reveal2 {
+      0%, 34% { transform: translateX(-280px); }
+      64% { transform: translateX(0px); }
+      94% { transform: translateX(0px); }
+      100% { transform: translateX(-280px); }
+    }
+    @keyframes moveCur2 {
+      0%, 34% { transform: translateX(0px); }
+      64% { transform: translateX(280px); }
+      94% { transform: translateX(280px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes opCur2 {
+      0% { opacity: 0; }
+      34%, 64% { opacity: 1; }
+      68%, 76%, 84%, 92% { opacity: 0; }
+      72%, 80%, 88% { opacity: 1; }
+      94%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 5 15; animation: flow 1.8s linear infinite; }
+    .w1 { transform-box: fill-box; transform-origin: center; animation: wave1 1.3s ease-in-out infinite; }
+    .w2 { transform-box: fill-box; transform-origin: center; animation: wave2 1.6s ease-in-out infinite; }
+    .clip1 { animation: reveal1 8.5s steps(41, end) infinite; }
+    .cur1  { animation: moveCur1 8.5s steps(41, end) infinite, opCur1 8.5s step-end infinite; }
+    .clip2 { animation: reveal2 8.5s steps(35, end) infinite; }
+    .cur2  { animation: moveCur2 8.5s steps(35, end) infinite, opCur2 8.5s step-end infinite; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="637" height="241" rx="14" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="637" height="241" rx="14" fill="url(#mgrid-light)" opacity="0.65" />
+
+  <g stroke="#7B808C" stroke-width="1"><line x1="13" y1="18" x2="23" y2="18"/><line x1="18" y1="13" x2="18" y2="23"/></g>
+  <g stroke="#7B808C" stroke-width="1"><line x1="617" y1="18" x2="627" y2="18"/><line x1="622" y1="13" x2="622" y2="23"/></g>
+  <g stroke="#7B808C" stroke-width="1"><line x1="13" y1="226" x2="23" y2="226"/><line x1="18" y1="221" x2="18" y2="231"/></g>
+  <g stroke="#7B808C" stroke-width="1"><line x1="617" y1="226" x2="627" y2="226"/><line x1="622" y1="221" x2="622" y2="231"/></g>
+
+  <!-- Subtle Studio Seal on Right -->
+  <g transform="translate(544, 100)">
+    <circle cx="0" cy="0" r="64" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1" />
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#C84B24" stroke-width="1.2" stroke-dasharray="18 6 4 6" />
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#BFB7A8" stroke-width="1" />
+    <text x="0" y="-6" text-anchor="middle" fill="#18191C" font-size="14" font-weight="700" letter-spacing="1" class="mono">AI</text>
+    <text x="0" y="9" text-anchor="middle" fill="#C84B24" font-size="14" font-weight="700" letter-spacing="1" class="mono">Engineer</text>
+  </g>
+
+  <!-- Editorial Display Name -->
+  <text x="30" y="62" fill="#18191C" font-size="31" font-weight="700" letter-spacing="-0.6" class="sans">Rana Muhammad</text>
+  <text x="30" y="98" fill="#18191C" font-size="31" font-weight="700" letter-spacing="-0.6" class="sans">Umar Javaid</text>
+  <rect x="30" y="109" width="72" height="3" rx="1.5" fill="#C84B24" />
+
+  <!-- Core Positioning Statement -->
+  <g clip-path="url(#type-c1-light)">
+    <text x="30" y="138" textLength="330" lengthAdjust="spacing" fill="#575B66" font-size="13" font-weight="500" class="mono">I build practical AI systems that connect</text>
+  </g>
+  <rect x="30" y="125" width="2.5" height="15" rx="1" fill="#C84B24" class="cur1" />
+  <g clip-path="url(#type-c2-light)">
+    <text x="30" y="158" textLength="278" lengthAdjust="spacing" fill="#18191C" font-size="13" font-weight="700" class="mono">models, data, tools, and workflows.</text>
+  </g>
+  <rect x="30" y="145" width="2.5" height="15" rx="1" fill="#C84B24" class="cur2" />
+
+  <!-- Bottom Specification Strip -->
+  <line x1="30" y1="185" x2="610" y2="185" stroke="#D6CFC2" stroke-width="1" />
+  <text x="30" y="202" fill="#575B66" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">JUNIOR AI ENGINEER · FEB 2026–PRESENT</text>
+  <text x="610" y="204" text-anchor="end" fill="#2D6A4F" font-size="10" font-weight="600" letter-spacing="0.6" class="mono">LANGGRAPH · RAG · FASTAPI · LIVEKIT</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 78" width="284" height="78" role="img" aria-label="LinkedIn: in/ranaumar4880">
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="281" height="75" rx="11" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <rect x="14" y="16" width="38" height="46" rx="8" fill="#181B21" stroke="#2A2E37" stroke-width="1" />
+  <g transform="translate(33, 39)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="none" stroke="#E86A42" stroke-width="1.5"/><text x="0" y="4" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="700" class="sans">in</text></g>
+  <text x="64" y="25" fill="#E86A42" font-size="9" font-weight="700" letter-spacing="0.9" class="mono">01 / NETWORK</text>
+  <text x="64" y="44" fill="#F3EFE6" font-size="14" font-weight="700" class="sans">LinkedIn</text>
+  <text x="64" y="60" fill="#9CA3AF" font-size="9.5" class="mono">in/ranaumar4880</text>
+  <text x="268" y="27" text-anchor="end" fill="#E86A42" font-size="12" font-weight="700" class="mono">↗</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 716" width="880" height="716" role="img" aria-label="Core Expertise">
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+
+  <!-- BOX A: Agentic AI & Structured Workflows -->
+  <rect x="2" y="2" width="433" height="244" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <rect x="20" y="18" width="26" height="26" rx="6" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="33" y="35" text-anchor="middle" fill="#E86A42" font-size="11.5" font-weight="700" class="mono">A</text><text x="56" y="35.5" fill="#F3EFE6" font-size="14.5" font-weight="700" class="sans">Agentic AI &amp; Structured Workflows</text>
+  <text x="20" y="61" fill="#9CA3AF" font-size="11" class="sans">Designing multi-step and multi-agent workflows where reasoning is</text>
+  <text x="20" y="76" fill="#9CA3AF" font-size="11" class="sans">paired with explicit routing, state, and verification rather than</text>
+  <text x="20" y="91" fill="#9CA3AF" font-size="11" class="sans">single unrestricted prompt-to-output calls.</text>
+  <circle cx="23" cy="110.5" r="2.5" fill="#E86A42" /><text x="34" y="114" fill="#F3EFE6" font-size="11.5" class="sans">Task routing and division of labor across supervisor &amp; specialists</text>
+  <circle cx="23" cy="129.5" r="2.5" fill="#E86A42" /><text x="34" y="133" fill="#F3EFE6" font-size="11.5" class="sans">Tool calling and external API integration with structured outputs</text>
+  <circle cx="23" cy="148.5" r="2.5" fill="#E86A42" /><text x="34" y="152" fill="#F3EFE6" font-size="11.5" class="sans">Pre-response retrieval, execution state, checkpoints, and</text>
+  <text x="34" y="167" fill="#F3EFE6" font-size="11.5" class="sans">human-in-the-loop review patterns</text>
+  <line x1="20" y1="192" x2="415" y2="192" stroke="#2A2E37" stroke-width="1" />
+  <rect x="20" y="206" width="76" height="22" rx="5" fill="#181B21" stroke="#E86A42" stroke-width="1" /><text x="58.2" y="220.5" text-anchor="middle" fill="#E86A42" font-size="10" font-weight="600" class="mono">LangGraph</text>
+  <rect x="103.5" y="206" width="76" height="22" rx="5" fill="#181B21" stroke="#52B788" stroke-width="1" /><text x="141.8" y="220.5" text-anchor="middle" fill="#52B788" font-size="10" font-weight="600" class="mono">LangChain</text>
+
+  <!-- BOX C: Voice & Conversational AI -->
+  <rect x="445" y="2" width="433" height="244" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <rect x="463" y="18" width="26" height="26" rx="6" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="476" y="35" text-anchor="middle" fill="#52B788" font-size="11.5" font-weight="700" class="mono">C</text><text x="499" y="35.5" fill="#F3EFE6" font-size="14.5" font-weight="700" class="sans">Voice &amp; Conversational AI</text>
+  <text x="463" y="61" fill="#9CA3AF" font-size="11" class="sans">Exploring and building real-time speech-enabled interfaces where</text>
+  <text x="463" y="76" fill="#9CA3AF" font-size="11" class="sans">conversational state and low-latency turn flow matter.</text>
+  <circle cx="466" cy="104.5" r="2.5" fill="#52B788" /><text x="477" y="108" fill="#F3EFE6" font-size="11.5" class="sans">Realtime AI agents and speech-enabled conversational workflows</text>
+  <circle cx="466" cy="125.5" r="2.5" fill="#52B788" /><text x="477" y="129" fill="#F3EFE6" font-size="11.5" class="sans">LiveKit and WebRTC integration for live voice communication</text>
+  <circle cx="466" cy="146.5" r="2.5" fill="#52B788" /><text x="477" y="150" fill="#F3EFE6" font-size="11.5" class="sans">Conversational state management across turns</text>
+  <line x1="463" y1="192" x2="858" y2="192" stroke="#2A2E37" stroke-width="1" />
+  <rect x="463" y="206" width="64" height="22" rx="5" fill="#181B21" stroke="#52B788" stroke-width="1" /><text x="494.8" y="220.5" text-anchor="middle" fill="#52B788" font-size="10" font-weight="600" class="mono">LiveKit</text>
+  <rect x="533.5" y="206" width="57" height="22" rx="5" fill="#181B21" stroke="#E86A42" stroke-width="1" /><text x="562.0" y="220.5" text-anchor="middle" fill="#E86A42" font-size="10" font-weight="600" class="mono">WebRTC</text>
+
+  <!-- BOX D: Backend & Infrastructure Engineering -->
+  <rect x="2" y="260" width="433" height="254" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <rect x="20" y="276" width="26" height="26" rx="6" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="33" y="293" text-anchor="middle" fill="#E86A42" font-size="11.5" font-weight="700" class="mono">D</text><text x="56" y="293.5" fill="#F3EFE6" font-size="14.5" font-weight="700" class="sans">Backend &amp; Infrastructure Engineering</text>
+  <text x="20" y="319" fill="#9CA3AF" font-size="11" class="sans">Pairing AI capabilities with dependable Python services, relational</text>
+  <text x="20" y="334" fill="#9CA3AF" font-size="11" class="sans">persistence, and asynchronous execution.</text>
+  <circle cx="23" cy="354.5" r="2.5" fill="#E86A42" /><text x="34" y="358" fill="#F3EFE6" font-size="11.5" class="sans">FastAPI REST API design &amp; integration with LLM services</text>
+  <circle cx="23" cy="373.5" r="2.5" fill="#E86A42" /><text x="34" y="377" fill="#F3EFE6" font-size="11.5" class="sans">Database-oriented design with PostgreSQL and SQLAlchemy</text>
+  <circle cx="23" cy="392.5" r="2.5" fill="#E86A42" /><text x="34" y="396" fill="#F3EFE6" font-size="11.5" class="sans">Async &amp; background task processing via Redis and Celery</text>
+  <circle cx="23" cy="411.5" r="2.5" fill="#E86A42" /><text x="34" y="415" fill="#F3EFE6" font-size="11.5" class="sans">Object storage with S3 &amp; MinIO, containerized with Docker</text>
+  <line x1="20" y1="436" x2="415" y2="436" stroke="#2A2E37" stroke-width="1" />
+  <rect x="20" y="449" width="64" height="22" rx="5" fill="#181B21" stroke="#52B788" stroke-width="1" /><text x="51.8" y="463.5" text-anchor="middle" fill="#52B788" font-size="10" font-weight="600" class="mono">FastAPI</text>
+  <rect x="90.5" y="449" width="83" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="132.0" y="463.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">PostgreSQL</text>
+  <rect x="180.5" y="449" width="83" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="222.0" y="463.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">SQLAlchemy</text>
+  <rect x="270.5" y="449" width="50" height="22" rx="5" fill="#181B21" stroke="#E86A42" stroke-width="1" /><text x="295.8" y="463.5" text-anchor="middle" fill="#E86A42" font-size="10" font-weight="600" class="mono">Redis</text>
+  <rect x="328.0" y="449" width="57" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="356.5" y="463.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">Celery</text>
+  <rect x="20" y="477" width="42" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="41.0" y="491.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">S3</text>
+  <rect x="69" y="477" width="50" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="94.2" y="491.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">MinIO</text>
+  <rect x="126.5" y="477" width="57" height="22" rx="5" fill="#181B21" stroke="#52B788" stroke-width="1" /><text x="155.0" y="491.5" text-anchor="middle" fill="#52B788" font-size="10" font-weight="600" class="mono">Docker</text>
+
+  <!-- BOX E: Applied Machine Learning -->
+  <rect x="445" y="260" width="433" height="254" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <rect x="463" y="276" width="26" height="26" rx="6" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="476" y="293" text-anchor="middle" fill="#52B788" font-size="11.5" font-weight="700" class="mono">E</text><text x="499" y="293.5" fill="#F3EFE6" font-size="14.5" font-weight="700" class="sans">Applied Machine Learning</text>
+  <text x="463" y="319" fill="#9CA3AF" font-size="11" class="sans">Translating raw tabular datasets into evaluated predictive models.</text>
+  <circle cx="466" cy="348.5" r="2.5" fill="#52B788" /><text x="477" y="352" fill="#F3EFE6" font-size="11.5" class="sans">Data collection, cleaning, missing-value handling, exploratory</text>
+  <text x="477" y="367" fill="#F3EFE6" font-size="11.5" class="sans">analysis, and feature engineering</text>
+  <circle cx="466" cy="385.5" r="2.5" fill="#52B788" /><text x="477" y="389" fill="#F3EFE6" font-size="11.5" class="sans">Regression modeling, comparative evaluation, and performance</text>
+  <text x="477" y="404" fill="#F3EFE6" font-size="11.5" class="sans">measurement</text>
+  <line x1="463" y1="436" x2="858" y2="436" stroke="#2A2E37" stroke-width="1" />
+  <rect x="463" y="456" width="64" height="22" rx="5" fill="#181B21" stroke="#E86A42" stroke-width="1" /><text x="494.8" y="470.5" text-anchor="middle" fill="#E86A42" font-size="10" font-weight="600" class="mono">XGBoost</text>
+  <rect x="533.5" y="456" width="96" height="22" rx="5" fill="#181B21" stroke="#52B788" stroke-width="1" /><text x="581.5" y="470.5" text-anchor="middle" fill="#52B788" font-size="10" font-weight="600" class="mono">Scikit-learn</text>
+  <rect x="636.5" y="456" width="57" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="665.0" y="470.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">Pandas</text>
+  <rect x="700.5" y="456" width="50" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="725.8" y="470.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">NumPy</text>
+
+  <!-- BOX B: Retrieval-Augmented Generation (RAG) - Full Width -->
+  <rect x="2" y="528" width="876" height="186" rx="12" fill="#111317" stroke="#2A2E37" stroke-width="1.5" />
+  <rect x="20" y="544" width="26" height="26" rx="6" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="33" y="561" text-anchor="middle" fill="#E86A42" font-size="11.5" font-weight="700" class="mono">B</text><text x="56" y="561.5" fill="#F3EFE6" font-size="14.5" font-weight="700" class="sans">Retrieval-Augmented Generation (RAG)</text>
+  <text x="20" y="587" fill="#9CA3AF" font-size="11.5" class="sans">Building knowledge systems grounded in external or organization-specific data with clear tenant and metadata boundaries.</text>
+  <circle cx="23" cy="610.5" r="2.5" fill="#E86A42" /><text x="34" y="614" fill="#F3EFE6" font-size="11.5" class="sans">End-to-end ingestion &amp; parsing for PDF, DOCX, JSON, text &amp; web</text>
+  <circle cx="23" cy="631.5" r="2.5" fill="#E86A42" /><text x="34" y="635" fill="#F3EFE6" font-size="11.5" class="sans">Text chunking, metadata extraction, embeddings &amp; vector indexing</text>
+  <circle cx="455" cy="610.5" r="2.5" fill="#52B788" /><text x="466" y="614" fill="#F3EFE6" font-size="11.5" class="sans">Semantic search, query routing, tenant isolation &amp; context prep</text>
+  <circle cx="455" cy="631.5" r="2.5" fill="#52B788" /><text x="466" y="635" fill="#F3EFE6" font-size="11.5" class="sans">Retrieval quality evaluation &amp; multi-source knowledge integration</text>
+  <line x1="20" y1="656" x2="858" y2="656" stroke="#2A2E37" stroke-width="1" />
+  <rect x="20" y="672" width="42" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="41.0" y="686.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">PDF</text>
+  <rect x="69" y="672" width="44" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="91.0" y="686.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">DOCX</text>
+  <rect x="120.0" y="672" width="44" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="142.0" y="686.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">JSON</text>
+  <rect x="171.0" y="672" width="57" height="22" rx="5" fill="#181B21" stroke="#52B788" stroke-width="1" /><text x="199.5" y="686.5" text-anchor="middle" fill="#52B788" font-size="10" font-weight="600" class="mono">Qdrant</text>
+  <rect x="235.0" y="672" width="50" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="260.2" y="686.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">FAISS</text>
+  <rect x="292.5" y="672" width="70" height="22" rx="5" fill="#181B21" stroke="#2A2E37" stroke-width="1" /><text x="327.5" y="686.5" text-anchor="middle" fill="#F3EFE6" font-size="10" font-weight="600" class="mono">ChromaDB</text>
+</svg>

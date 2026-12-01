@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 78" width="284" height="78" role="img" aria-label="Portfolio: ranaumar.tech">
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="281" height="75" rx="11" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1.5" />
+  <rect x="14" y="16" width="38" height="46" rx="8" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1" />
+  <g transform="translate(33, 39)"><circle cx="0" cy="0" r="8.5" fill="none" stroke="#C84B24" stroke-width="1.5"/><ellipse cx="0" cy="0" rx="3.8" ry="8.5" fill="none" stroke="#18191C" stroke-width="1.1"/><line x1="-8.5" y1="0" x2="8.5" y2="0" stroke="#18191C" stroke-width="1.1"/></g>
+  <text x="64" y="25" fill="#C84B24" font-size="9" font-weight="700" letter-spacing="0.9" class="mono">03 / WEB</text>
+  <text x="64" y="44" fill="#18191C" font-size="14" font-weight="700" class="sans">Portfolio</text>
+  <text x="64" y="60" fill="#575B66" font-size="9.5" class="mono">ranaumar.tech</text>
+  <text x="268" y="27" text-anchor="end" fill="#C84B24" font-size="12" font-weight="700" class="mono">↗</text>
+</svg>

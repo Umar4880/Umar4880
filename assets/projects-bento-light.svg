@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304" role="img" aria-label="Selected Projects Bento Overview">
+  
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+    @keyframes wave1 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+    @keyframes wave2 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 5 15; animation: flow 1.8s linear infinite; }
+    .w1 { transform-box: fill-box; transform-origin: center; animation: wave1 1.3s ease-in-out infinite; }
+    .w2 { transform-box: fill-box; transform-origin: center; animation: wave2 1.6s ease-in-out infinite; }
+  </style>
+
+  <!-- Card 1: Research Console (x=2, y=2, w=446, h=144) -->
+  <rect x="2" y="2" width="446" height="144" rx="12" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1.5" />
+  <text x="20" y="27" fill="#C84B24" font-size="9.5" font-weight="700" letter-spacing="0.9" class="mono">MULTI-AGENT APPLICATION</text>
+  <text x="20" y="54" fill="#18191C" font-size="17" font-weight="700" class="sans">Research Console</text>
+  <text x="20" y="76" fill="#575B66" font-size="11.5" class="sans">Supervisor-routed agent workflow</text>
+  <text x="20" y="93" fill="#575B66" font-size="11.5" class="sans">with web search &amp; file-aware synthesis.</text>
+  <text x="20" y="126" fill="#7B808C" font-size="10" class="mono">LANGGRAPH · ROUTING · ITERATIVE REVIEW</text>
+
+  <!-- Mini Agent Graph -->
+  <rect x="302" y="20" width="130" height="108" rx="8" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1" />
+  <rect x="336" y="30" width="62" height="20" rx="4" fill="#E5DFD2" stroke="#C84B24" stroke-width="1" />
+  <text x="367" y="43" text-anchor="middle" fill="#18191C" font-size="8.5" font-weight="700" class="mono">SUPERVISOR</text>
+  <line x1="367" y1="50" x2="367" y2="62" stroke="#BFB7A8" stroke-width="1.2" />
+  <line x1="325" y1="62" x2="409" y2="62" stroke="#BFB7A8" stroke-width="1.2" />
+  <line x1="325" y1="62" x2="325" y2="72" stroke="#BFB7A8" stroke-width="1.2" />
+  <line x1="367" y1="62" x2="367" y2="72" stroke="#BFB7A8" stroke-width="1.2" />
+  <line x1="409" y1="62" x2="409" y2="72" stroke="#BFB7A8" stroke-width="1.2" />
+  <rect x="308" y="72" width="34" height="18" rx="3" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="325" y="84" text-anchor="middle" fill="#575B66" font-size="7.5" class="mono">RSRCH</text>
+  <rect x="350" y="72" width="34" height="18" rx="3" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="367" y="84" text-anchor="middle" fill="#575B66" font-size="7.5" class="mono">WRITE</text>
+  <rect x="392" y="72" width="34" height="18" rx="3" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="409" y="84" text-anchor="middle" fill="#575B66" font-size="7.5" class="mono">EDIT</text>
+  <rect x="336" y="98" width="62" height="18" rx="4" fill="#F6F3EC" stroke="#2D6A4F" stroke-width="1" />
+  <text x="367" y="110" text-anchor="middle" fill="#2D6A4F" font-size="8" font-weight="700" class="mono">CRITIC</text>
+
+  <!-- Card 2: Growmino RAG Backend (x=462, y=2, w=416, h=144) -->
+  <rect x="462" y="2" width="416" height="144" rx="12" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1.5" />
+  <text x="480" y="27" fill="#2D6A4F" font-size="9.5" font-weight="700" letter-spacing="0.9" class="mono">BUSINESS RAG SERVICE</text>
+  <text x="480" y="54" fill="#18191C" font-size="17" font-weight="700" class="sans">Growmino RAG Backend</text>
+  <text x="480" y="76" fill="#575B66" font-size="11.5" class="sans">Multi-tenant knowledge boundaries,</text>
+  <text x="480" y="93" fill="#575B66" font-size="11.5" class="sans">document parsing &amp; metadata filtering.</text>
+  <text x="480" y="126" fill="#7B808C" font-size="10" class="mono">FASTAPI · PDF / DOCX / JSON · VECTORS</text>
+
+  <!-- Mini Tenant Isolation Graphic -->
+  <rect x="742" y="20" width="120" height="108" rx="8" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1" />
+  <rect x="752" y="30" width="44" height="22" rx="4" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="774" y="44" text-anchor="middle" fill="#575B66" font-size="8" class="mono">PDF</text>
+  <rect x="752" y="57" width="44" height="22" rx="4" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="774" y="71" text-anchor="middle" fill="#575B66" font-size="8" class="mono">DOCX</text>
+  <rect x="752" y="84" width="44" height="22" rx="4" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="774" y="98" text-anchor="middle" fill="#575B66" font-size="8" class="mono">JSON</text>
+  <line x1="803" y1="28" x2="803" y2="114" stroke="#C84B24" stroke-width="1.5" stroke-dasharray="3 3" />
+  <rect x="810" y="36" width="42" height="30" rx="4" fill="#E5DFD2" stroke="#2D6A4F" stroke-width="1" />
+  <text x="831" y="54" text-anchor="middle" fill="#2D6A4F" font-size="7.5" font-weight="700" class="mono">TNT A</text>
+  <rect x="810" y="74" width="42" height="30" rx="4" fill="#E5DFD2" stroke="#D6CFC2" stroke-width="1" />
+  <text x="831" y="92" text-anchor="middle" fill="#575B66" font-size="7.5" font-weight="700" class="mono">TNT B</text>
+
+  <!-- Card 3: Real Estate Price Prediction (x=2, y=160, w=416, h=142) -->
+  <rect x="2" y="160" width="416" height="142" rx="12" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1.5" />
+  <text x="20" y="185" fill="#C84B24" font-size="9.5" font-weight="700" letter-spacing="0.9" class="mono">SUPERVISED ML REGRESSION</text>
+  <text x="20" y="212" fill="#18191C" font-size="17" font-weight="700" class="sans">Real Estate Price Prediction</text>
+  <text x="20" y="234" fill="#575B66" font-size="11.5" class="sans">Zameen.com dataset cleaning,</text>
+  <text x="20" y="251" fill="#575B66" font-size="11.5" class="sans">feature engineering &amp; evaluation.</text>
+  <text x="20" y="284" fill="#2D6A4F" font-size="10.5" font-weight="700" class="mono">XGBOOST · ~0.83 R² EVALUATION</text>
+
+  <!-- Mini Regression Plot -->
+  <rect x="282" y="178" width="120" height="106" rx="8" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1" />
+  <line x1="296" y1="268" x2="390" y2="268" stroke="#BFB7A8" stroke-width="1.2" />
+  <line x1="296" y1="192" x2="296" y2="268" stroke="#BFB7A8" stroke-width="1.2" />
+  <circle cx="308" cy="256" r="2.5" fill="#575B66" />
+  <circle cx="322" cy="244" r="2.5" fill="#575B66" />
+  <circle cx="334" cy="248" r="2.5" fill="#575B66" />
+  <circle cx="348" cy="228" r="2.5" fill="#575B66" />
+  <circle cx="360" cy="222" r="2.5" fill="#575B66" />
+  <circle cx="378" cy="206" r="2.5" fill="#575B66" />
+  <line x1="302" y1="260" x2="384" y2="202" stroke="#C84B24" stroke-width="2" />
+  <text x="342" y="198" fill="#18191C" font-size="9" font-weight="700" class="mono">R² ~0.83</text>
+
+  <!-- Card 4: Vid Corona Smart Assistant (x=432, y=160, w=446, h=142) -->
+  <rect x="432" y="160" width="446" height="142" rx="12" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1.5" />
+  <text x="450" y="185" fill="#575B66" font-size="9.5" font-weight="700" letter-spacing="0.9" class="mono">EDUCATIONAL CONCEPT</text>
+  <text x="450" y="212" fill="#18191C" font-size="17" font-weight="700" class="sans">Vid Corona Smart Assistant</text>
+  <text x="450" y="234" fill="#575B66" font-size="11.5" class="sans">Student-focused AI assistant concept</text>
+  <text x="450" y="251" fill="#575B66" font-size="11.5" class="sans">for accessible explanations &amp; exam prep.</text>
+  <text x="450" y="284" fill="#7B808C" font-size="10" class="mono">CONCEPT PROJECT · STUDY WORKFLOWS</text>
+
+  <!-- Mini Study Flow Graphic -->
+  <rect x="742" y="178" width="120" height="106" rx="8" fill="#EDE8DD" stroke="#D6CFC2" stroke-width="1" />
+  <rect x="756" y="192" width="92" height="22" rx="4" fill="#F6F3EC" stroke="#D6CFC2" stroke-width="1" />
+  <text x="802" y="206" text-anchor="middle" fill="#18191C" font-size="8.5" class="mono">TOPIC QUERY</text>
+  <line x1="802" y1="214" x2="802" y2="224" stroke="#BFB7A8" stroke-width="1.2" />
+  <rect x="756" y="224" width="92" height="22" rx="4" fill="#E5DFD2" stroke="#C84B24" stroke-width="1" />
+  <text x="802" y="238" text-anchor="middle" fill="#C84B24" font-size="8.5" font-weight="700" class="mono">PLAIN EXPLAIN</text>
+  <line x1="802" y1="246" x2="802" y2="254" stroke="#BFB7A8" stroke-width="1.2" />
+  <rect x="756" y="254" width="92" height="20" rx="4" fill="#F6F3EC" stroke="#2D6A4F" stroke-width="1" />
+  <text x="802" y="267" text-anchor="middle" fill="#2D6A4F" font-size="8.5" class="mono">EXAM PREP</text>
+</svg>
